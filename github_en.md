@@ -460,6 +460,24 @@ If the file is missing, the script should create it automatically on first run.
 
 ---
 
+## 📞 Contacts and Support
+
+If you have any questions or encounter issues during installation, you can contact the guide author:
+
+<div align="center">
+
+### 🔗 Contact the Author
+
+[![X (Twitter)](https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ai_dgn)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/ai_dgn)
+
+**X (Twitter):** [@ai_dgn](https://x.com/ai_dgn)  
+**Discord:** `ai_dgn`
+
+</div>
+
+---
+
 ## 📝 License
 
 This guide was created for the [rl-swarm](https://github.com/gensyn-ai/rl-swarm) project by Gensyn.

@@ -460,6 +460,24 @@ ls -la configs/code-gen-swarm.yaml
 
 ---
 
+## 📞 Контакты и поддержка
+
+Если у вас возникли вопросы или проблемы при установке, вы можете связаться с автором гайда:
+
+<div align="center">
+
+### 🔗 Связь с автором
+
+[![X (Twitter)](https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ai_dgn)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/ai_dgn)
+
+**X (Twitter):** [@ai_dgn](https://x.com/ai_dgn)  
+**Discord:** `ai_dgn`
+
+</div>
+
+---
+
 ## 📝 Лицензия
 
 Этот гайд создан для проекта [rl-swarm](https://github.com/gensyn-ai/rl-swarm) от Gensyn.
